@@ -36,7 +36,7 @@ int main()
     if (1 / Ts < 2 * f || Ts <= 0 || n <= 0) // verifying the nyquist criteria
     {
         printf("This wave will be misrepresented and thus cant be shown");
-return 1;
+        return 1;
     }
     float sinn[n];
     float coss[n];
